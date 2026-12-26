@@ -1,0 +1,18 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+
+# Frontend
+streamlit
+requests
+
+# Testing
+pytest
+httpx
+
+# Utilities
+numpy
+pandas
+python-dotenv
