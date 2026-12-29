@@ -7,9 +7,10 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Datasets
-data/
-*.zip
+# Datasets managed by DVC
+data/raw/*
+!data/raw/.gitignore
+!data/raw/*.dvc
 
 # Model weights
 *.pth

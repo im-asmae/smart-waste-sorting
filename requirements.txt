@@ -16,3 +16,8 @@ httpx
 numpy
 pandas
 python-dotenv
+
+torch
+torchvision
+
+dvc[s3]
