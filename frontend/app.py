@@ -1,16 +1,17 @@
 import streamlit as st
 import requests
 from PIL import Image
+import os
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000/predict")
 
 st.set_page_config(
     page_title="Smart Waste Sorting",
-    page_icon="♻️",
+    page_icon="",
     layout="centered"
 )
 
-st.title("♻️ Smart Waste Sorting")
+st.title("Smart Waste Sorting")
 st.write("Upload an image to identify the type of waste.")
 
 uploaded_file = st.file_uploader(
