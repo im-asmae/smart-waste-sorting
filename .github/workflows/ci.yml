@@ -30,3 +30,8 @@ jobs:
         run: pytest -v
         env:
           PYTHONPATH: .
+
+      - name: SonarQube Cloud Analysis
+        uses: SonarSource/sonarqube-scan-action@v5
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
