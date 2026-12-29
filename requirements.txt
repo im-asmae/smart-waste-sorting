@@ -21,3 +21,4 @@ torch
 torchvision
 
 dvc[s3]
+mlflow

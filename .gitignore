@@ -16,9 +16,13 @@ data/raw/*
 *.pth
 *.pt
 *.onnx
+!ml/models/best_mobilenetv3.pth
 
 # MLflow
 mlruns/
+
+# Local MLflow database
+mlflow.db
 
 # Environment variables
 .env
