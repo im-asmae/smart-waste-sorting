@@ -9,9 +9,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Python dependencies
-COPY requirements.txt .
+COPY backend/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
+# Install CPU-only PyTorch
+RUN pip install --no-cache-dir torch torchvision \
+    --index-url https://download.pytorch.org/whl/cpu
+    
 # Copy application and model
 COPY backend/ ./backend/
 COPY ml/models/best_mobilenetv3.pth ./ml/models/best_mobilenetv3.pth

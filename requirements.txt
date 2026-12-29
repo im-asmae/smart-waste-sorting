@@ -22,3 +22,5 @@ torchvision
 
 dvc[s3]
 mlflow
+
+prometheus-fastapi-instrumentator
