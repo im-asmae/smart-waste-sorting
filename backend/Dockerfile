@@ -1,19 +1,18 @@
-
 FROM python:3.12-slim
 
 WORKDIR /app
 
-# System dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 \
     && rm -rf /var/lib/apt/lists/*
 
-# Install Python dependencies
 COPY backend/requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
 
-# Install CPU-only PyTorch
-RUN pip install --no-cache-dir torch torchvision \
+RUN pip install --no-cache-dir --only-binary=:all: \
+    -r requirements.txt
+
+RUN pip install --no-cache-dir --only-binary=:all: \
+    torch==2.14.1 torchvision==0.29.1 \
     --index-url https://download.pytorch.org/whl/cpu
     
 # Copy application and model

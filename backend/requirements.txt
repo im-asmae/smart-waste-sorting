@@ -1,7 +1,6 @@
-
-fastapi
-uvicorn[standard]
-python-multipart
-pillow
-numpy
-prometheus-fastapi-instrumentator
+fastapi==0.170.1
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+pillow==13.0.0
+numpy==2.6.0
+prometheus-fastapi-instrumentator==8.1.1

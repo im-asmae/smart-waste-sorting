@@ -1,5 +1,6 @@
-
 -r requirements.txt
+
 prometheus-fastapi-instrumentator
-torch
-torchvision
+
+torch==2.14.1
+torchvision==0.29.1

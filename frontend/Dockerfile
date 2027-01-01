@@ -5,8 +5,8 @@ WORKDIR /app
 
 # Install frontend dependencies
 COPY frontend/requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
-
+RUN pip install --no-cache-dir --only-binary=:all: \
+    -r requirements.txt
 # Copy Streamlit application
 COPY frontend/ .
 
