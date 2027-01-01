@@ -1,4 +1,4 @@
-# Python
+﻿# Python
 __pycache__/
 *.py[cod]
 .venv/
@@ -35,3 +35,5 @@ mlflow.db
 # OS
 .DS_Store
 Thumbs.db
+!.env.example
+
