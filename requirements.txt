@@ -11,7 +11,7 @@ requests
 # Testing
 pytest
 httpx
-
+httpx2==2.18.4
 # Utilities
 numpy
 pandas
