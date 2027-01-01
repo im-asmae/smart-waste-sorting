@@ -28,7 +28,7 @@ class WasteClassifier:
         checkpoint = torch.load(
             MODEL_PATH,
             map_location=self.device,
-            weights_only=False
+            weights_only=True
         )
 
         self.classes = checkpoint["classes"]

@@ -37,3 +37,4 @@ mlflow.db
 Thumbs.db
 !.env.example
 
+coverage.xml

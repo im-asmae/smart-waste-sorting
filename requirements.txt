@@ -24,3 +24,4 @@ dvc[s3]
 mlflow
 
 prometheus-fastapi-instrumentator
+pytest-cov==7.1.0

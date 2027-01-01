@@ -20,6 +20,9 @@ RUN pip install --no-cache-dir torch torchvision \
 COPY backend/ ./backend/
 COPY ml/models/best_mobilenetv3.pth ./ml/models/best_mobilenetv3.pth
 
+RUN useradd --create-home --uid 10001 appuser
+USER appuser
+
 # Expose API port
 EXPOSE 8000
 
